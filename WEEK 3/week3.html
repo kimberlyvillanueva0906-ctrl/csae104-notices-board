@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMMMSU Campus Notices Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <img src="dmmmsulogo.png" alt="DMMMSU Logo" class="logo">
+            <div>
+                <h1>Campus Notices Board</h1>
+                <p>Don Mariano Marcos Memorial State University</p>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#submit">Submit Notice</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section id="about">
+            <h2>Welcome to the Campus Notices Board</h2>
+            <p>
+                This website provides students and staff with important
+                campus announcements, activities, and upcoming deadlines.
+                Check this page regularly for updates.
+            </p>
+        </section>
+
+        <section id="notices">
+            <h2>Latest Campus Notices</h2>
+
+            <div class="notices">
+                <article class="notice">
+                    <span class="tag announcement">Announcement</span>
+                    <h3>Enrollment Reminder</h3>
+                    <p>Students are reminded to complete their enrollment requirements.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+
+                <article class="notice">
+                    <span class="tag event">Event</span>
+                    <h3>Campus Clean-Up Drive</h3>
+                    <p>Students are encouraged to participate in the campus clean-up activity.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+
+                <article class="notice">
+                    <span class="tag deadline">Deadline</span>
+                    <h3>Submission of Requirements</h3>
+                    <p>Please submit all required documents before the given deadline.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+
+                <article class="notice">
+                    <span class="tag announcement">Announcement</span>
+                    <h3>Library Schedule</h3>
+                    <p>Check the updated library schedule before visiting.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+
+                <article class="notice">
+                    <span class="tag event">Event</span>
+                    <h3>Student Orientation</h3>
+                    <p>Students are invited to attend the upcoming orientation program.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+
+                <article class="notice">
+                    <span class="tag deadline">Deadline</span>
+                    <h3>Project Submission</h3>
+                    <p>Submit your project outputs on or before the announced deadline.</p>
+                    <p class="date">Posted: November 28, 2026</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="submit">
+            <h2>Submit a Notice</h2>
+
+            <form>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="title">Notice Title:</label>
+                <input type="text" id="title" name="title" required>
+
+                <label for="category">Category:</label>
+                <select id="category" name="category">
+                    <option value="announcement">Announcement</option>
+                    <option value="event">Event</option>
+                    <option value="deadline">Deadline</option>
+                </select>
+
+                <label for="message">Notice Details:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Submit Notice</button>
+            </form>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Important Deadlines</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Activity</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Enrollment</td>
+                    <td>December 5, 2026</td>
+                </tr>
+                <tr>
+                    <td>Project Submission</td>
+                    <td>December 10, 2026</td>
+                </tr>
+                <tr>
+                    <td>Document Submission</td>
+                    <td>December 15, 2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 DMMMSU Campus Notices Board. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
