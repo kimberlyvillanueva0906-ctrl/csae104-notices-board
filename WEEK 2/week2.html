@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMMMSU Campus Notices Board</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <img src="dmmmsu.png">
+
+            <div>
+                <h1>Don Mariano Marcos Memorial State University</h1>
+                <p>Quality Education for All</p>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="content">
+
+            <!-- LEFT MENU -->
+            <aside class="menu">
+                <h2>Menu</h2>
+
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#notices">Announcements</a></li>
+                        <li><a href="#deadlines">Deadlines</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- CENTER CONTENT -->
+            <section class="main-content">
+
+                <section id="home">
+                    <h2>Campus Notices</h2>
+
+                    <p>
+                        Welcome to DMMMSU Campus Notices Board!
+                        Stay informed and updated with the latest
+                        university announcements, activities, and
+                        important reminders.
+                    </p>
+
+                    <p class="highlight">
+                        Learn, Grow, and Achieve with DMMMSU!
+                    </p>
+                </section>
+
+                <hr>
+
+                <section id="about">
+                    <h2>About Our University</h2>
+
+                    <img class="school-image"
+                         src="bagongpilipinas.png"
+                         alt="DMMMSU University Logo">
+
+                    <p>
+                        Don Mariano Marcos Memorial State University
+                        is committed to providing quality education
+                        and developing responsible, knowledgeable,
+                        and productive students.
+                    </p>
+
+                    <p>
+                        We encourage every student to work hard,
+                        respect others, and participate in university
+                        activities.
+                    </p>
+                </section>
+
+                <hr>
+
+                <section id="notices">
+                    <h2>Latest Announcements</h2>
+
+                    <article class="notice">
+                        <h3>Enrollment Announcement</h3>
+                        <p>
+                            Students are reminded to complete their
+                            enrollment requirements before the deadline.
+                        </p>
+                        <p class="meta">
+                            Posted:
+                            <time datetime="2026-11-28">November 28, 2026</time>
+                        </p>
+                        <span class="tag">Academic</span>
+                    </article>
+
+                    <article class="notice">
+                        <h3>Library Schedule</h3>
+                        <p>
+                            The university library is open from
+                            Monday to Friday for students.
+                        </p>
+                        <p class="meta">
+                            Posted:
+                            <time datetime="2026-11-27">November 27, 2026</time>
+                        </p>
+                        <span class="tag">Announcement</span>
+                    </article>
+
+                    <article class="notice">
+                        <h3>University Activity</h3>
+                        <p>
+                            Students are encouraged to participate
+                            in upcoming university activities.
+                        </p>
+                        <p class="meta">
+                            Posted:
+                            <time datetime="2026-11-26">November 26, 2026</time>
+                        </p>
+                        <span class="tag">Activity</span>
+                    </article>
+                </section>
+
+                <hr>
+
+                <section id="deadlines">
+                    <h2>Important Deadlines</h2>
+
+                    <ul>
+                        <li>Enrollment</li>
+                        <li>Library Registration</li>
+                        <li>University Activities</li>
+                        <li>School Requirements</li>
+                    </ul>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Activity</th>
+                                <th>Date</th>
+                                <th>Category</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Enrollment</td>
+                                <td>December 5, 2026</td>
+                                <td>Academic</td>
+                            </tr>
+                            <tr>
+                                <td>Library Registration</td>
+                                <td>December 8, 2026</td>
+                                <td>Announcement</td>
+                            </tr>
+                            <tr>
+                                <td>University Activity</td>
+                                <td>December 12, 2026</td>
+                                <td>Activity</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+            </section>
+
+            <!-- RIGHT FORM -->
+            <aside class="post-notice" id="contact">
+                <h2>Post a Notice</h2>
+
+                <form action="#" method="post">
+
+                    <div class="form-group">
+                        <label for="title">Notice Title</label>
+                        <input type="text"
+                               id="title"
+                               name="title"
+                               placeholder="Enter notice title"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select category</option>
+                            <option value="academic">Academic</option>
+                            <option value="announcement">Announcement</option>
+                            <option value="activity">Activity</option>
+                            <option value="event">Event</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date"
+                               id="date"
+                               name="date"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Notice Message</label>
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  placeholder="Write your announcement here..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+
+                    <button type="submit">Post Notice</button>
+
+                </form>
+            </aside>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <h3>Don Mariano Marcos Memorial State University</h3>
+            <p>Committed to Quality Education and Excellence</p>
+            <p>&copy; 2026 DMMMSU. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
