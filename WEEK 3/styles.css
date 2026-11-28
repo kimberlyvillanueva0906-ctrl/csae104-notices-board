@@ -1,0 +1,276 @@
+
+/* GENERAL SETTINGS */
+:root {
+    --brand: #176b45;
+    --brand-dark: #105236;
+    --brand-soft: #e2f2e8;
+    --page: #f4f8f5;
+    --surface: #ffffff;
+    --text: #24332b;
+    --border: #d5e3d9;
+    --radius: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "main"
+        "aside"
+        "footer";
+    gap: 16px;
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    background: var(--page);
+    color: var(--text);
+}
+
+/* HEADER */
+header {
+    grid-area: header;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 24px;
+    padding: 20px 16px;
+    background: var(--brand);
+    color: white;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 65px;
+    height: auto;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+header p {
+    margin: 4px 0 0;
+}
+
+/* NAVIGATION */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: var(--brand-dark);
+}
+
+/* MAIN CONTENT */
+main {
+    grid-area: main;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+h2 {
+    color: var(--brand-dark);
+}
+
+/* NOTICE GRID */
+.notices {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.notice {
+    margin-bottom: 0;
+    padding: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.notice h3 {
+    margin-top: 12px;
+    color: var(--brand-dark);
+}
+
+.notice p {
+    margin-bottom: 8px;
+}
+
+.date {
+    font-size: 0.85rem;
+    color: #64756a;
+}
+
+/* NOTICE TAGS */
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.announcement {
+    background: #e2f2e8;
+    color: #176b45;
+}
+
+.event {
+    background: #e5edfa;
+    color: #28558c;
+}
+
+.deadline {
+    background: #fff1d6;
+    color: #865b12;
+}
+
+/* FORM */
+form {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: var(--brand);
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--brand-dark);
+}
+
+/* ASIDE AND TABLE */
+aside {
+    grid-area: aside;
+    width: calc(100% - 32px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    background: var(--brand-soft);
+    color: var(--brand-dark);
+}
+
+/* FOOTER */
+footer {
+    grid-area: footer;
+    padding: 18px;
+    background: var(--brand-dark);
+    color: white;
+    text-align: center;
+}
+
+/* RESPONSIVE IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TABLET */
+@media (min-width: 600px) {
+    .notices {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 960px) {
+    body {
+        grid-template-columns: 1fr 300px;
+        grid-template-areas:
+            "header header"
+            "main aside"
+            "footer footer";
+    }
+
+    .notices {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    header {
+        padding: 24px 32px;
+    }
+
+    aside {
+        width: auto;
+        margin: 0 16px 0 0;
+    }
+}
