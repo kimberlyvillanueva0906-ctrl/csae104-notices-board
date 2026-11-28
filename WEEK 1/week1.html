@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Notices</title>
+</head>
+<body>
+
+    <header>
+        <img src="dmmmsulogo.png" alt="DMMMSU Logo">
+        <h1>Don Mariano Marcos Memorial State University</h1>
+
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#deadlines">Deadlines</a></li>
+                <li><a href="#submit">Post a Notice</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="notices">
+            <h2>Campus Notices</h2>
+
+            <article>
+                <h3>Library Hours Extended</h3>
+                <p>
+                    <time datetime="2026-10-12">12 October 2026</time>
+                    · Academic
+                </p>
+                <p>The library stays open until 9 PM during midterm week.</p>
+            </article>
+
+            <article>
+                <h3>Upcoming Campus Activities</h3>
+                <p>
+                    <time datetime="2026-11-30">30 November 2026</time>
+                    · Event
+                </p>
+                <p>Students are encouraged to join upcoming campus activities.</p>
+            </article>
+
+            <article>
+                <h3>Campus Cleanliness Reminder</h3>
+                <p>
+                    <time datetime="2026-11-28">28 November 2026</time>
+                    · General
+                </p>
+                <p>Everyone is reminded to keep the campus clean.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="about">
+            <h2>Faculty Members</h2>
+            <img src="pilipinas.jpeg" alt="Map of the Philippines">
+
+            <ul>
+                <li>Maam Haydee</li>
+                <li>Sir Cha</li>
+                <li>Sir Z</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="deadlines">
+            <h2>Notice Categories</h2>
+
+            <ul>
+                <li>Academic</li>
+                <li>Event</li>
+                <li>General</li>
+            </ul>
+
+            <h2>Upcoming Deadlines</h2>
+
+            <table>
+                <caption>Deadlines this month</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Enrolment ends</td>
+                        <td>20 January</td>
+                    </tr>
+                    <tr>
+                        <td>Programming contest registration</td>
+                        <td>25 January</td>
+                    </tr>
+                    <tr>
+                        <td>Project submission</td>
+                        <td>30 January</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="submit">
+            <h2>Post a Notice</h2>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="title">Title</label><br>
+                    <input type="text" id="title" name="title" required maxlength="100">
+                </p>
+
+                <p>
+                    <label for="category">Category</label><br>
+                    <select id="category" name="category">
+                        <option value="academic">Academic</option>
+                        <option value="event">Event</option>
+                        <option value="general">General</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="date">Date</label><br>
+                    <input type="date" id="date" name="date">
+                </p>
+
+                <p>
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </p>
+
+                <p>
+                    <label for="email">Your email</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <button type="submit">Post Notice</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>College of Computer Science</h2>
+        <p>Don Mariano Marcos Memorial State University</p>
+    </footer>
+
+</body>
+</html>
